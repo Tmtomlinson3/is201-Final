@@ -1,0 +1,98 @@
+/* Written from scratch. No Bootstrap on these pages. */
+body {
+    font-family: 'Comic Sans MS', 'Comic Neue', sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    color: #3a2418;
+    background-color: #fbe9d0;
+    margin: 0px;
+}
+a {color: #9c3a22;}
+a:hover {color: #7a2a15;}
+h1, h2 {color: #9c3a22; line-height: 1.2;}
+li {margin-bottom: 6px;}
+
+.header {
+    background-color: #7d2f1c;
+    color: #fff3e0;
+    padding: 30px 20px;
+    text-align: center;
+}
+.header h1 {color: #ffffff; font-size: 42px; margin: 10px 0px;}
+.header a {color: #ffd699;}
+.header a:hover {color: #ffffff;}
+.mainbody {
+    max-width: 1170px;
+    margin: 0px auto;
+    padding: 20px;
+}
+.box {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 10px 30px 24px 30px;
+    margin-bottom: 26px;
+    overflow: auto;
+}
+.photoright {
+    float: right;
+    width: 300px;
+    margin: 20px 0px 20px 30px;
+}
+.video {
+    width: 100%;
+    max-width: 760px;
+    aspect-ratio: 16 / 9;
+    border: 0px;
+}
+.tableau {
+    display: block;
+    margin: 0px auto;
+    width: 100%;
+    max-width: 1000px;
+    height: 830px;
+    border: 0px;
+}
+.bold {font-weight: bold;}
+.button {
+    display: inline-block;
+    background-color: #9c3a22;
+    color: #ffffff;
+    padding: 8px 20px;
+    text-decoration: none;
+}
+.button:hover {color: #ffffff; background-color: #7d2f1c;}
+.footer {
+    text-align: center;
+    font-size: 14px;
+    padding: 20px;
+}
+
+/* Kanye page */
+.kanyebg {background-color: #f6dcc4;}
+
+.ranking {font-size: 20px;}
+.ranking > li {
+    clear: both;
+    min-height: 150px;
+    padding: 14px 0px;
+    border-bottom: 1px solid #cccccc;
+    overflow: hidden;
+    list-style-position: inside;
+}
+.ranking > li:last-child {border-bottom: 0px;}
+.ranking ul {font-size: 17px; overflow: hidden;}
+.cover {
+    float: left;
+    width: 150px;
+    height: 150px;
+    margin-right: 24px;
+}
+
+@media (max-width: 700px) {
+    .photoright {float: none; width: 100%; margin: 10px 0px;}
+    .header h1 {font-size: 32px;}
+    .ranking {padding-left: 0px; font-size: 19px;}
+    .cover {width: 100px; height: 100px; margin-right: 14px;}
+    .ranking > li {min-height: 100px;}
+    .box {padding: 6px 18px 18px 18px;}
+}
