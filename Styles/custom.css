@@ -1,0 +1,46 @@
+/* Custom styles that override Bootstrap. Never edit bootstrap.min.css directly. */
+body {
+    font-family: 'Nunito', Verdana, sans-serif;
+    color: #3a2418;
+    background-color: #ffffff;
+}
+h1, h2, h4, .navbar-brand {
+    font-family: 'Comic Neue', 'Comic Sans MS', sans-serif;
+    font-weight: 700;
+}
+a {color: #a8412a;}
+
+.navbar {
+    background-color: #a8412a;
+}
+.navbar-brand, .navbar-brand:hover {color: #ffffff;}
+.nav-link, .nav-link:hover {color: #f8e6cf;}
+.nav-link.active {color: #ffffff !important; font-weight: 700;}
+.navbar-toggler {background-color: #f8e6cf;}
+
+.accent {color: #a8412a;}
+.social {color: #3a2418;}
+.social:hover {color: #a8412a;}
+
+.photo {
+    width: 100%;
+}
+.book {
+    width: 200px;
+}
+
+.section-title {
+    color: #a8412a;
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 6px;
+    margin: 40px 0 20px 0;
+    scroll-margin-top: 70px;
+}
+.job {margin-bottom: 26px;}
+.job-title {font-style: italic;}
+.job-date {color: #7a4f35;}
+
+footer {
+    border-top: 1px solid #cccccc;
+    font-size: 14px;
+}
